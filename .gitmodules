@@ -1,0 +1,3 @@
+[submodule "numerical_simulation"]
+	path = numerical_simulation
+	url = /home/osasda/workspace/osada-yum/CPU_f90_MC_simulation_spin/numerical_simulation
