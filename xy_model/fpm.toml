@@ -1,0 +1,53 @@
+name = "XY_model_simulation"
+version = "0.1.0"
+license = "GPL-3.0"
+author = "osada-yum"
+maintainer = "osada.yum@gmail.com"
+copyright = "Copyright 2024, osada-yum"
+[build]
+auto-executables = true
+auto-tests = true
+auto-examples = true
+module-naming = false
+external-modules = ["mpi"]
+[install]
+library = false
+[fortran]
+implicit-typing = false
+implicit-external = false
+source-form = "free"
+[dependencies]
+numeric_simulation = { git = "https://github.com/osada-yum/Numerical_utilities.git" }
+
+[[executable]]
+name = "xy2d_relaxation"
+source-dir = "app"
+main = "xy2d_relaxation.f90"
+[[executable]]
+name = "mpi_xy2d_relaxation"
+source-dir = "app"
+main = "mpi_xy2d_relaxation.f90"
+[[executable]]
+name = "mpi_xy2d_simple_relaxation"
+source-dir = "app"
+main = "mpi_xy2d_simple_relaxation.f90"
+[[executable]]
+name = "mpi_xy2d_dual_lattice_relaxation"
+source-dir = "app"
+main = "mpi_xy2d_dual_lattice_relaxation.f90"
+[[executable]]
+name = "mpi_xy2d_dual_lattice_continuous_update_row_relaxation"
+source-dir = "app"
+main = "mpi_xy2d_dual_lattice_continuous_update_row_relaxation.f90"
+[[executable]]
+name = "mpi_xy2d_dual_lattice_continuous_update_lattice_relaxation"
+source-dir = "app"
+main = "mpi_xy2d_dual_lattice_continuous_update_lattice_relaxation.f90"
+[[executable]]
+name = "mpi_xy2d_periodic_correlation_simple_relaxation"
+source-dir = "app"
+main = "mpi_xy2d_periodic_correlation_simple_relaxation.f90"
+[[executable]]
+name = "mpi_xy2d_periodic_correlation_dual_lattice_relaxation"
+source-dir = "app"
+main = "mpi_xy2d_periodic_correlation_dual_lattice_relaxation.f90"

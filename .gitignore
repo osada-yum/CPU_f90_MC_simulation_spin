@@ -39,3 +39,16 @@
 
 # debug information files
 *.dwo
+
+# R
+.RData
+.Rhistory
+
+# Some files
+*.old
+
+# compressed
+*.tar
+*.tar.xz
+*.tar.gz
+*.zip
